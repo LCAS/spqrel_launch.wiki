@@ -1,6 +1,6 @@
 # TMUX
 
-We run everything via [tmux]() on our Pepper. Here's how to cross-compile tmux for Pepper. An older version is needed as the newest doesn't work with Pepper's locale:
+We run everything via [tmux](https://github.com/tmux/tmux/wiki) on our Pepper. Here's how to cross-compile a statically linked `tmux` for Pepper. An older version is needed as the newest doesn't work with Pepper's locale:
 
 ```
 wget https://github.com/tmux/tmux/releases/download/2.1/tmux-2.1.tar.gz
@@ -10,5 +10,17 @@ cd tmux-2.1
 make -j8
 scp tmux nao@10.82.0.81:spqrel/bin # make sure you use YOUR Pepper's IP address, obviously
 ```
+For the SPQReL team, tmux is installed in `~/spqrel/bin`.
 
-Have a look at the [TMux Cheatsheet](https://tmuxcheatsheet.com/)!
+Have a look at the [TMux Cheatsheet](https://tmuxcheatsheet.com/), but the most essential commands are
+
+| short cut | what it does |
++-----------+--------------|
+| `tmux a`  | attach to a session|
+| `[Ctrl-b] d | detach from session |
+| `[Ctrl-b] w | window selector |
+| `[Ctrl-b] p | previous window |
+| `[Ctrl-b] n | next window |
+| `[Ctrl-b]  | next window |
+
+
