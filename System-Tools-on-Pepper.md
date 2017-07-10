@@ -26,6 +26,16 @@ Have a look at the [TMux Cheatsheet](https://tmuxcheatsheet.com/), but the most 
 | `[Ctrl-b] Up/Down/Left/Right | Move to the split screen above/below/left/right |
 | `[Ctrl-b] z | Zoom or unzoom current split window |
 
+## Some cool tmux tricks:
+
+### kill all processes in the current tmux session (for shutdown):
+```
+tmux list-panes -s -F "#{pane_pid} #{pane_current_command}" | grep -v tmux | awk '{print $1}' | xargs kill -9
+```
+
+This is defined as an alias in our Pepper as `kill-tmux` and should be run *inside* an running tmux session.
+
+
 
 
 
