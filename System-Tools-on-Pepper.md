@@ -15,12 +15,17 @@ For the SPQReL team, tmux is installed in `~/spqrel/bin`.
 Have a look at the [TMux Cheatsheet](https://tmuxcheatsheet.com/), but the most essential commands are
 
 | short cut | what it does |
-+-----------+--------------|
+| ---------- | -------------- |
 | `tmux a`  | attach to a session|
 | `[Ctrl-b] d | detach from session |
 | `[Ctrl-b] w | window selector |
 | `[Ctrl-b] p | previous window |
 | `[Ctrl-b] n | next window |
-| `[Ctrl-b]  | next window |
+| `[Ctrl-b] " | split vertically |
+| `[Ctrl-b] % | split horizontally |
+| `[Ctrl-b] Up/Down/Left/Right | Move to the split screen above/below/left/right |
+| `[Ctrl-b] z | Zoom or unzoom current split window |
+
+
 
 
